@@ -1,0 +1,6 @@
+1. Giai nen ZIP. Mo index.html bang Chrome de xem thu.
+2. Vao https://github.com/duyenandminh/duyenminh-wedding . Add file > Upload files. Keo index.html va thu muc assets vao goc repository. Commit changes.
+3. Settings > Pages > Deploy from a branch > main > /(root) > Save.
+4. Cho trien khai thanh cong. Link: https://duyenandminh.github.io/duyenminh-wedding/
+5. Link rieng: them ?guest=Ten%20khach vao cuoi link.
+6. Chi dang nhac khi co quyen su dung. Kiem tra RSVP va nhac tren dien thoai.
